@@ -3,12 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="dirstAPITesting">
+      <class name="tests.UserDatabaseValidationTest">
         <methods>
-          <include name="getUser"/>
-          <include name="postUser"/>
+          <include name="validateUserCreatedInDatabase"/>
         </methods>
-      </class> <!-- dirstAPITesting -->
+      </class> <!-- tests.UserDatabaseValidationTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
